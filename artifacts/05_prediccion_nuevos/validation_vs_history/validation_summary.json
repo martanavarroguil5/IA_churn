@@ -1,0 +1,127 @@
+{
+  "aggregate_summary": {
+    "historical_mature_churn_rate": 0.1403300912021602,
+    "new_mean_predicted_probability": 0.13984638715134243,
+    "recommended_threshold": 0.205,
+    "new_share_above_recommended_threshold": 0.319234238749123
+  },
+  "dimension_metrics": [
+    {
+      "column": "modelo",
+      "spearman_hist_vs_pred_mean": 1.0,
+      "spearman_hist_vs_pred_mean_pvalue": 0.0,
+      "spearman_hist_vs_high_risk_share": 1.0,
+      "spearman_hist_vs_high_risk_share_pvalue": 0.0
+    },
+    {
+      "column": "forma_pago",
+      "spearman_hist_vs_pred_mean": 1.0,
+      "spearman_hist_vs_pred_mean_pvalue": 0.0,
+      "spearman_hist_vs_high_risk_share": 0.7999999999999999,
+      "spearman_hist_vs_high_risk_share_pvalue": 0.20000000000000007
+    },
+    {
+      "column": "equipamiento",
+      "spearman_hist_vs_pred_mean": 1.0,
+      "spearman_hist_vs_pred_mean_pvalue": 0.0,
+      "spearman_hist_vs_high_risk_share": 1.0,
+      "spearman_hist_vs_high_risk_share_pvalue": 0.0
+    },
+    {
+      "column": "tienda_desc",
+      "spearman_hist_vs_pred_mean": 0.02097902097902098,
+      "spearman_hist_vs_pred_mean_pvalue": 0.9484022252365223,
+      "spearman_hist_vs_high_risk_share": -0.0979020979020979,
+      "spearman_hist_vs_high_risk_share_pvalue": 0.762121655996299
+    },
+    {
+      "column": "pvp_bucket",
+      "spearman_hist_vs_pred_mean": 0.9999999999999999,
+      "spearman_hist_vs_pred_mean_pvalue": 1.4042654220543672e-24
+    },
+    {
+      "column": "margen_bucket",
+      "spearman_hist_vs_pred_mean": 0.9999999999999999,
+      "spearman_hist_vs_pred_mean_pvalue": 1.4042654220543672e-24
+    }
+  ],
+  "topk_summary": [
+    {
+      "top_share": 0.05,
+      "clients": 498,
+      "mean_probability": 0.3627381931533475,
+      "expected_churners": 180.64362019036705,
+      "share_expected_churners": 0.12947067279512153
+    },
+    {
+      "top_share": 0.1,
+      "clients": 997,
+      "mean_probability": 0.3421125766004105,
+      "expected_churners": 341.0862388706093,
+      "share_expected_churners": 0.2444629086883757
+    },
+    {
+      "top_share": 0.2,
+      "clients": 1995,
+      "mean_probability": 0.31493558030035307,
+      "expected_churners": 628.2964826992044,
+      "share_expected_churners": 0.4503118806196969
+    },
+    {
+      "top_share": 0.3,
+      "clients": 2993,
+      "mean_probability": 0.2904480743823049,
+      "expected_churners": 869.3110866262386,
+      "share_expected_churners": 0.6230515704631517
+    },
+    {
+      "top_share": 0.4,
+      "clients": 3990,
+      "mean_probability": 0.26487423846719244,
+      "expected_churners": 1056.8482114840979,
+      "share_expected_churners": 0.7574629474263805
+    },
+    {
+      "top_share": 0.5,
+      "clients": 4988,
+      "mean_probability": 0.24035675239554066,
+      "expected_churners": 1198.8994809489568,
+      "share_expected_churners": 0.859273758179813
+    }
+  ],
+  "segment_summary": [
+    {
+      "segmento_riesgo": "CRITICO",
+      "clientes": 969,
+      "campanas_activas": 969,
+      "prob_media": 0.34318867788745644,
+      "margen_incremental": 22200.174050628808,
+      "margen_campana_medio": 0.10282882533598849
+    },
+    {
+      "segmento_riesgo": "ALTO",
+      "clientes": 2029,
+      "campanas_activas": 2029,
+      "prob_media": 0.26542168373681174,
+      "margen_incremental": 62341.16291642454,
+      "margen_campana_medio": 0.08795875867244835
+    },
+    {
+      "segmento_riesgo": "MEDIO_ALTO",
+      "clientes": 196,
+      "campanas_activas": 196,
+      "prob_media": 0.20992361273970284,
+      "margen_incremental": 3080.555558079783,
+      "margen_campana_medio": 0.03146955936489175
+    },
+    {
+      "segmento_riesgo": "BAJO",
+      "clientes": 6806,
+      "campanas_activas": 6806,
+      "prob_media": 0.0715385753658384,
+      "margen_incremental": 67596.44699595885,
+      "margen_campana_medio": 0.017393999994147948
+    }
+  ],
+  "output_dir": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/05_prediccion_nuevos/validation_vs_history"
+}

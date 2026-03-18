@@ -1,0 +1,227 @@
+{
+  "global_mean_probability": 0.13791317440455209,
+  "top_feature_groups": [
+    {
+      "feature_group": "modelo",
+      "importance": 0.08653183979720978
+    },
+    {
+      "feature_group": "seguro",
+      "importance": 0.05703524818584832
+    },
+    {
+      "feature_group": "bundle_por_precio_pct",
+      "importance": 0.04697800383526984
+    },
+    {
+      "feature_group": "bundle_postventa_score",
+      "importance": 0.04065980135157976
+    },
+    {
+      "feature_group": "perfil",
+      "importance": 0.034615862143337145
+    },
+    {
+      "feature_group": "pvp",
+      "importance": 0.032714337657861525
+    },
+    {
+      "feature_group": "margen_eur_bruto",
+      "importance": 0.03262580345281511
+    },
+    {
+      "feature_group": "equipamiento",
+      "importance": 0.029039505283328867
+    },
+    {
+      "feature_group": "indice_valor_producto",
+      "importance": 0.02726503676083647
+    },
+    {
+      "feature_group": "seguro_bateria_flag",
+      "importance": 0.026805391759918282
+    },
+    {
+      "feature_group": "equipamiento_nivel",
+      "importance": 0.025192530206286697
+    },
+    {
+      "feature_group": "mantenimientos_gratuitos",
+      "importance": 0.024988370711497124
+    },
+    {
+      "feature_group": "margen_eur",
+      "importance": 0.024505604910527164
+    },
+    {
+      "feature_group": "tipo",
+      "importance": 0.02288711980704988
+    },
+    {
+      "feature_group": "margen_pct_catalogo",
+      "importance": 0.02250423849354026
+    }
+  ],
+  "directional_drivers": [
+    {
+      "feature": "modelo",
+      "feature_value": "H",
+      "rows": 1803,
+      "mean_probability": 0.027847318745482276,
+      "risk_delta": -0.11006585565906982,
+      "label": "modelo = H"
+    },
+    {
+      "feature": "perfil_postventa_segmento",
+      "feature_value": "SI|SI|Contado",
+      "rows": 622,
+      "mean_probability": 0.0346453994480762,
+      "risk_delta": -0.10326777495647588,
+      "label": "perfil_postventa_segmento = SI|SI|Contado"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "PREMIUM|RENTA_DESCONOCIDA|MARGEN_ALTO",
+      "rows": 1436,
+      "mean_probability": 0.03788233938224892,
+      "risk_delta": -0.10003083502230317,
+      "label": "valor_cliente_segmento = PREMIUM|RENTA_DESCONOCIDA|MARGEN_ALTO"
+    },
+    {
+      "feature": "perfil_postventa_segmento",
+      "feature_value": "NO|SI|Contado",
+      "rows": 2292,
+      "mean_probability": 0.04085824475412609,
+      "risk_delta": -0.097054929650426,
+      "label": "perfil_postventa_segmento = NO|SI|Contado"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "PREMIUM|RENTA_ALTA|MARGEN_ALTO",
+      "rows": 936,
+      "mean_probability": 0.04784563418665523,
+      "risk_delta": -0.09006754021789685,
+      "label": "valor_cliente_segmento = PREMIUM|RENTA_ALTA|MARGEN_ALTO"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "PREMIUM|RENTA_MEDIA_ALTA|MARGEN_ALTO",
+      "rows": 906,
+      "mean_probability": 0.049904763002073665,
+      "risk_delta": -0.08800841140247842,
+      "label": "valor_cliente_segmento = PREMIUM|RENTA_MEDIA_ALTA|MARGEN_ALTO"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "PREMIUM|RENTA_BAJA|MARGEN_ALTO",
+      "rows": 747,
+      "mean_probability": 0.0499224511876217,
+      "risk_delta": -0.08799072321693038,
+      "label": "valor_cliente_segmento = PREMIUM|RENTA_BAJA|MARGEN_ALTO"
+    },
+    {
+      "feature": "perfil_postventa_segmento",
+      "feature_value": "NO|SI|Prestamo Bancario",
+      "rows": 255,
+      "mean_probability": 0.050629362077491816,
+      "risk_delta": -0.08728381232706027,
+      "label": "perfil_postventa_segmento = NO|SI|Prestamo Bancario"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "PREMIUM|RENTA_MEDIA|MARGEN_ALTO",
+      "rows": 801,
+      "mean_probability": 0.05176024111423459,
+      "risk_delta": -0.0861529332903175,
+      "label": "valor_cliente_segmento = PREMIUM|RENTA_MEDIA|MARGEN_ALTO"
+    },
+    {
+      "feature": "margen_neto_segmento",
+      "feature_value": "MARGEN_ALTO",
+      "rows": 7087,
+      "mean_probability": 0.05259841828129743,
+      "risk_delta": -0.08531475612325465,
+      "label": "margen_neto_segmento = MARGEN_ALTO"
+    },
+    {
+      "feature": "equipamiento",
+      "feature_value": "Low",
+      "rows": 6508,
+      "mean_probability": 0.2562637311028554,
+      "risk_delta": 0.1183505566983033,
+      "label": "equipamiento = Low"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "ENTRY|RENTA_BAJA|MARGEN_MEDIO",
+      "rows": 965,
+      "mean_probability": 0.23780930388653906,
+      "risk_delta": 0.09989612948198698,
+      "label": "valor_cliente_segmento = ENTRY|RENTA_BAJA|MARGEN_MEDIO"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "ENTRY|RENTA_MEDIA|MARGEN_MEDIO",
+      "rows": 818,
+      "mean_probability": 0.23698487435556864,
+      "risk_delta": 0.09907169995101656,
+      "label": "valor_cliente_segmento = ENTRY|RENTA_MEDIA|MARGEN_MEDIO"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "CORE|RENTA_MEDIA|PERDIDA",
+      "rows": 525,
+      "mean_probability": 0.227694027908755,
+      "risk_delta": 0.08978085350420292,
+      "label": "valor_cliente_segmento = CORE|RENTA_MEDIA|PERDIDA"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "ENTRY|RENTA_BAJA|MARGEN_BAJO",
+      "rows": 900,
+      "mean_probability": 0.22545260543614287,
+      "risk_delta": 0.08753943103159079,
+      "label": "valor_cliente_segmento = ENTRY|RENTA_BAJA|MARGEN_BAJO"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "CORE|RENTA_BAJA|PERDIDA",
+      "rows": 511,
+      "mean_probability": 0.2211303341326413,
+      "risk_delta": 0.08321715972808921,
+      "label": "valor_cliente_segmento = CORE|RENTA_BAJA|PERDIDA"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "ENTRY|RENTA_MEDIA_ALTA|MARGEN_MEDIO",
+      "rows": 773,
+      "mean_probability": 0.21929329859323302,
+      "risk_delta": 0.08138012418868093,
+      "label": "valor_cliente_segmento = ENTRY|RENTA_MEDIA_ALTA|MARGEN_MEDIO"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "ENTRY|RENTA_ALTA|MARGEN_MEDIO",
+      "rows": 744,
+      "mean_probability": 0.21845396622302332,
+      "risk_delta": 0.08054079181847124,
+      "label": "valor_cliente_segmento = ENTRY|RENTA_ALTA|MARGEN_MEDIO"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "CORE|RENTA_MEDIA_ALTA|PERDIDA",
+      "rows": 549,
+      "mean_probability": 0.21367721951088026,
+      "risk_delta": 0.07576404510632817,
+      "label": "valor_cliente_segmento = CORE|RENTA_MEDIA_ALTA|PERDIDA"
+    },
+    {
+      "feature": "valor_cliente_segmento",
+      "feature_value": "ENTRY|RENTA_MEDIA|MARGEN_BAJO",
+      "rows": 891,
+      "mean_probability": 0.21178392301920762,
+      "risk_delta": 0.07387074861465553,
+      "label": "valor_cliente_segmento = ENTRY|RENTA_MEDIA|MARGEN_BAJO"
+    }
+  ]
+}

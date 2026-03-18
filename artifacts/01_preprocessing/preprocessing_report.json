@@ -1,0 +1,122 @@
+{
+  "source_files": {
+    "historical": "bq-results-20260211-093843-1770799837095.csv",
+    "new_clients": "nuevos_clientes.csv",
+    "costs": "Costes.csv"
+  },
+  "row_counts": {
+    "historical_raw": 58049,
+    "historical_clean": 58049,
+    "new_raw": 10000,
+    "new_clean": 10000
+  },
+  "schema_alignment": {
+    "only_in_historical_raw": [
+      "Churn_400",
+      "DAYS_LAST_SERVICE",
+      "Fue_Lead"
+    ],
+    "only_in_new_raw": [
+      "Lead_compra_1"
+    ]
+  },
+  "target_distribution": {
+    "0": 52956,
+    "1": 5093
+  },
+  "key_findings": [
+    "DAYS_LAST_SERVICE queda fuera del modelo base por riesgo alto de leakage.",
+    "El target churn_400 presenta censura temporal severa: antes de 606 dias de seguimiento no aparecen positivos.",
+    "Se crea target_mature_400_flag para entrenar y validar solo sobre cohortes con ventana suficiente.",
+    "Fue_Lead es redundante con origen y se sustituye por origen_internet_flag.",
+    "Lead_compra_1 aparece solo en nuevos clientes y duplica Lead_compra; se elimina.",
+    "Los 10.000 nuevos clientes no tienen revisiones ni kilometraje de taller; esas columnas se marcan como no informadas.",
+    "QUEJA llega completamente vacia en nuevos clientes; se normaliza a DESCONOCIDO y se anade una bandera de presencia.",
+    "Customer_ID se repite entre filas y tambien entre historico y nuevos clientes; conviene vigilar fugas al validar."
+  ],
+  "recommended_exclusions_from_model": [
+    "registro_id",
+    "customer_id",
+    "id_producto",
+    "codigo_postal",
+    "fecha_base",
+    "days_last_service"
+  ],
+  "quality_metrics": {
+    "historical_duplicate_rows": 0,
+    "historical_duplicate_registro_id": 0,
+    "historical_duplicate_customer_id": 13996,
+    "customer_id_overlap_historical_vs_new": 1477,
+    "days_last_service_missing_rate_historical": 0.4663,
+    "queja_missing_rate_new_raw": 1.0,
+    "new_clients_without_revisions_rate": 1.0,
+    "min_positive_followup_days_historical": 606,
+    "mature_target_400_share_historical": 0.6252
+  },
+  "model_candidate_columns": [
+    "anio_venta",
+    "antiguedad_vehiculo_anios",
+    "antiguedad_vehiculo_dias",
+    "codigo_postal_prefijo",
+    "comision_marca_pct",
+    "coste_transporte",
+    "coste_venta_no_impuestos",
+    "coste_venta_no_impuestos_missing_flag",
+    "costes_modelo_missing_flag",
+    "dataset",
+    "days_last_service_missing_flag",
+    "dias_hasta_fin_garantia",
+    "edad",
+    "en_garantia",
+    "encuesta_cliente_zona_taller",
+    "encuesta_cliente_zona_taller_missing_flag",
+    "equipamiento",
+    "extension_garantia",
+    "extension_garantia_flag",
+    "fecha_fin_garantia",
+    "fecha_venta",
+    "followup_days",
+    "forma_pago",
+    "fuel",
+    "garantia_vencida_flag",
+    "gastos_marketing_pct_catalogo",
+    "genero",
+    "genero_missing_flag",
+    "km_medio_por_revision",
+    "km_medio_por_revision_missing_flag",
+    "km_ultima_revision",
+    "km_ultima_revision_missing_flag",
+    "kw",
+    "lead_compra",
+    "mantenimiento_medio_coste",
+    "mantenimientos_gratuitos",
+    "margen_distribuidor_pct",
+    "margen_eur",
+    "margen_eur_bruto",
+    "margen_pct_catalogo",
+    "mes_venta",
+    "modelo",
+    "motivo_venta",
+    "origen",
+    "origen_internet_flag",
+    "prov_desc",
+    "pvp",
+    "queja",
+    "queja_flag",
+    "queja_informada_flag",
+    "renta_media_estimada",
+    "renta_media_estimada_missing_flag",
+    "revisiones",
+    "seguro_bateria_flag",
+    "seguro_bateria_largo_plazo",
+    "sin_revisiones_flag",
+    "status_social",
+    "status_social_missing_flag",
+    "target_mature_400_flag",
+    "tienda_desc",
+    "tipo_carroceria",
+    "transmision",
+    "trimestre_venta",
+    "zona"
+  ]
+}

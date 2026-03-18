@@ -1,0 +1,113 @@
+column,status,reason
+bundle_por_precio_pct,derived_feature,Feature derivada en 02_feature_engineering.
+bundle_postventa_score,derived_feature,Feature derivada en 02_feature_engineering.
+comision_sobre_margen_pct,derived_feature,Feature derivada en 02_feature_engineering.
+coste_venta_pct,derived_feature,Feature derivada en 02_feature_engineering.
+descuento_implicito_eur,derived_feature,Feature derivada en 02_feature_engineering.
+descuento_implicito_pct,derived_feature,Feature derivada en 02_feature_engineering.
+descuento_por_kw,derived_feature,Feature derivada en 02_feature_engineering.
+edad_segmento,derived_feature,Feature derivada en 02_feature_engineering.
+engagement_score,derived_feature,Feature derivada en 02_feature_engineering.
+equipamiento_nivel,derived_feature,Feature derivada en 02_feature_engineering.
+extension_financiada_flag,derived_feature,Feature derivada en 02_feature_engineering.
+extension_garantia_grupo,derived_feature,Feature derivada en 02_feature_engineering.
+extension_regalo_flag,derived_feature,Feature derivada en 02_feature_engineering.
+financiacion_marca_flag,derived_feature,Feature derivada en 02_feature_engineering.
+indice_valor_producto,derived_feature,Feature derivada en 02_feature_engineering.
+kw_por_1000eur,derived_feature,Feature derivada en 02_feature_engineering.
+mantenimiento_sobre_pvp_pct,derived_feature,Feature derivada en 02_feature_engineering.
+margen_neto_pct,derived_feature,Feature derivada en 02_feature_engineering.
+margen_neto_segmento,derived_feature,Feature derivada en 02_feature_engineering.
+margen_neto_sobre_bruto,derived_feature,Feature derivada en 02_feature_engineering.
+margen_por_kw,derived_feature,Feature derivada en 02_feature_engineering.
+marketing_sobre_margen_pct,derived_feature,Feature derivada en 02_feature_engineering.
+modelo_equipamiento_combo,derived_feature,Feature derivada en 02_feature_engineering.
+modelo_grupo,derived_feature,Feature derivada en 02_feature_engineering.
+modelo_origen_combo,derived_feature,Feature derivada en 02_feature_engineering.
+motivo_no_particular_flag,derived_feature,Feature derivada en 02_feature_engineering.
+origen_online_flag,derived_feature,Feature derivada en 02_feature_engineering.
+pago_motivo_combo,derived_feature,Feature derivada en 02_feature_engineering.
+pago_origen_combo,derived_feature,Feature derivada en 02_feature_engineering.
+perfil_postventa_segmento,derived_feature,Feature derivada en 02_feature_engineering.
+precio_por_kw,derived_feature,Feature derivada en 02_feature_engineering.
+presion_costes_pct,derived_feature,Feature derivada en 02_feature_engineering.
+prestamo_bancario_flag,derived_feature,Feature derivada en 02_feature_engineering.
+pvp_segmento,derived_feature,Feature derivada en 02_feature_engineering.
+ratio_pvp_renta,derived_feature,Feature derivada en 02_feature_engineering.
+renta_segmento,derived_feature,Feature derivada en 02_feature_engineering.
+residuo_renta_vehiculo,derived_feature,Feature derivada en 02_feature_engineering.
+status_social_grupo,derived_feature,Feature derivada en 02_feature_engineering.
+valor_cliente_segmento,derived_feature,Feature derivada en 02_feature_engineering.
+valor_financiado_estimado,derived_feature,Feature derivada en 02_feature_engineering.
+venta_financiada_flag,derived_feature,Feature derivada en 02_feature_engineering.
+anio_venta,excluded,"Captura cohortes temporales y censura de observacion, no comportamiento."
+antiguedad_vehiculo_anios,excluded,Inconsistente en scoring porque fecha_venta es posterior a fecha_base.
+antiguedad_vehiculo_dias,excluded,Inconsistente en scoring porque fecha_venta es posterior a fecha_base.
+codigo_postal,excluded,Demasiada cardinalidad; se usa solo el prefijo.
+coste_transporte,excluded,Constante en todos los registros.
+costes_modelo_missing_flag,excluded,No hay modelos faltantes en costes; columna constante.
+dataset,excluded,"Marca tecnica de procedencia, no una caracteristica del cliente."
+days_last_service,excluded,Leakage directo respecto a la definicion del target.
+days_last_service_missing_flag,excluded,Derivada de variable excluida por leakage.
+dias_hasta_fin_garantia,excluded,Inconsistente en scoring por fecha base desalineada con ventas 2024.
+en_garantia,excluded,Deriva de fecha base y no es consistente entre historico y scoring.
+extension_garantia_flag,excluded,Redundante; se conserva el detalle de extension_garantia.
+fecha_base,excluded,Fecha fija de corte; no representa una caracteristica del cliente.
+fecha_fin_garantia,excluded,Se reemplaza por rasgos estables no dependientes de fecha base.
+fecha_venta,excluded,Introduce sesgo temporal por ventana de observacion incompleta.
+followup_days,excluded,"Se usa solo para filtrar cohortes maduras del target, no como feature de scoring."
+garantia_vencida_flag,excluded,Derivada de fecha base desalineada con scoring.
+id_producto,excluded,Alta cardinalidad y catalogo distinto en scoring 2024.
+km_medio_por_revision,excluded,No disponible en nuevos clientes al momento de la prediccion.
+km_medio_por_revision_missing_flag,excluded,Derivada de variable no disponible en scoring.
+km_ultima_revision,excluded,No disponible en nuevos clientes al momento de la prediccion.
+km_ultima_revision_missing_flag,excluded,Derivada de variable no disponible en scoring.
+margen_distribuidor_pct,excluded,Constante en todos los registros.
+mes_venta,excluded,"Captura cohortes temporales y censura de observacion, no comportamiento."
+origen_internet_flag,excluded,Redundante con la variable categorica origen.
+prov_desc,excluded,Jerarquia determinista de tienda_desc; redundante.
+queja,excluded,No disponible en scoring; llega 100% vacia en nuevos clientes.
+queja_flag,excluded,Redundante y no disponible en scoring.
+queja_informada_flag,excluded,Derivada de variable no disponible en scoring.
+revisiones,excluded,En nuevos clientes vale 0 para todos; no aporta variacion en scoring.
+sin_revisiones_flag,excluded,En nuevos clientes vale 1 para todos; no discrimina en scoring.
+target_mature_400_flag,excluded,Bandera de soporte para entrenamiento; no esta disponible como señal productiva estable.
+transmision,excluded,Duplicada exacta de fuel en este dataset.
+trimestre_venta,excluded,"Captura cohortes temporales y censura de observacion, no comportamiento."
+zona,excluded,Jerarquia determinista de tienda_desc; redundante.
+codigo_postal_prefijo,selected_raw,Feature retenida para modelado production-safe.
+comision_marca_pct,selected_raw,Feature retenida para modelado production-safe.
+coste_venta_no_impuestos,selected_raw,Feature retenida para modelado production-safe.
+coste_venta_no_impuestos_missing_flag,selected_raw,Feature retenida para modelado production-safe.
+edad,selected_raw,Feature retenida para modelado production-safe.
+encuesta_cliente_zona_taller,selected_raw,Feature retenida para modelado production-safe.
+encuesta_cliente_zona_taller_missing_flag,selected_raw,Feature retenida para modelado production-safe.
+equipamiento,selected_raw,Feature retenida para modelado production-safe.
+extension_garantia,selected_raw,Feature retenida para modelado production-safe.
+forma_pago,selected_raw,Feature retenida para modelado production-safe.
+fuel,selected_raw,Feature retenida para modelado production-safe.
+gastos_marketing_pct_catalogo,selected_raw,Feature retenida para modelado production-safe.
+genero,selected_raw,Feature retenida para modelado production-safe.
+genero_missing_flag,selected_raw,Feature retenida para modelado production-safe.
+kw,selected_raw,Feature retenida para modelado production-safe.
+lead_compra,selected_raw,Feature retenida para modelado production-safe.
+mantenimiento_medio_coste,selected_raw,Feature retenida para modelado production-safe.
+mantenimientos_gratuitos,selected_raw,Feature retenida para modelado production-safe.
+margen_eur,selected_raw,Feature retenida para modelado production-safe.
+margen_eur_bruto,selected_raw,Feature retenida para modelado production-safe.
+margen_pct_catalogo,selected_raw,Feature retenida para modelado production-safe.
+modelo,selected_raw,Feature retenida para modelado production-safe.
+motivo_venta,selected_raw,Feature retenida para modelado production-safe.
+origen,selected_raw,Feature retenida para modelado production-safe.
+pvp,selected_raw,Feature retenida para modelado production-safe.
+renta_media_estimada,selected_raw,Feature retenida para modelado production-safe.
+renta_media_estimada_missing_flag,selected_raw,Feature retenida para modelado production-safe.
+seguro_bateria_flag,selected_raw,Feature retenida para modelado production-safe.
+seguro_bateria_largo_plazo,selected_raw,Feature retenida para modelado production-safe.
+status_social,selected_raw,Feature retenida para modelado production-safe.
+status_social_missing_flag,selected_raw,Feature retenida para modelado production-safe.
+tienda_desc,selected_raw,Feature retenida para modelado production-safe.
+tipo_carroceria,selected_raw,Feature retenida para modelado production-safe.
+churn_400,target,Variable objetivo del problema.
+customer_id,traceability_only,"Se conserva para trazabilidad y validacion por grupos, no para modelar."
+registro_id,traceability_only,"Se conserva para trazabilidad y validacion por grupos, no para modelar."

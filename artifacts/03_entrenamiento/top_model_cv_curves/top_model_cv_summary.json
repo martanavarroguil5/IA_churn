@@ -1,0 +1,35 @@
+[
+  {
+    "model_name": "random_forest_ohe_balanced_deep",
+    "base_rate": 0.14029470495076773,
+    "mean_roc_auc": 0.7679697344606139,
+    "mean_average_precision": 0.2888872157945123,
+    "mean_log_loss": 0.5107666469034673,
+    "std_roc_auc": 0.003287384341335555,
+    "std_average_precision": 0.008480102012934034,
+    "std_log_loss": 0.004561517437931013,
+    "diagnostic_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/03_entrenamiento/top_model_cv_curves/random_forest_ohe_balanced_deep_cv_diagnostics.png"
+  },
+  {
+    "model_name": "catboost_balanced_tuned",
+    "base_rate": 0.14029470495076773,
+    "mean_roc_auc": 0.7471719423913895,
+    "mean_average_precision": 0.26514039272991546,
+    "mean_log_loss": 0.6487609254059183,
+    "std_roc_auc": 0.014264625230939094,
+    "std_average_precision": 0.022945517555785326,
+    "std_log_loss": 0.04484735786807846,
+    "diagnostic_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/03_entrenamiento/top_model_cv_curves/catboost_balanced_tuned_cv_diagnostics.png"
+  },
+  {
+    "model_name": "xgboost_ohe_balanced_tuned",
+    "base_rate": 0.14029470495076773,
+    "mean_roc_auc": 0.7708307173163857,
+    "mean_average_precision": 0.2932329598239345,
+    "mean_log_loss": 0.5804736024397427,
+    "std_roc_auc": 0.0010607352032986368,
+    "std_average_precision": 0.0026042729451255697,
+    "std_log_loss": 0.005646889210129256,
+    "diagnostic_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/03_entrenamiento/top_model_cv_curves/xgboost_ohe_balanced_tuned_cv_diagnostics.png"
+  }
+]

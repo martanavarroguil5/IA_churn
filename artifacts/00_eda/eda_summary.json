@@ -1,0 +1,249 @@
+{
+  "historical_rows": 58049,
+  "new_clients_rows": 10000,
+  "cost_rows": 11,
+  "historical_columns": 40,
+  "new_clients_columns": 38,
+  "cost_columns": 7,
+  "historical_duplicate_code_rows": 0,
+  "new_clients_duplicate_code_rows": 0,
+  "shared_columns_between_historical_and_new": 37,
+  "historical_only_columns": [
+    "Churn_400",
+    "DAYS_LAST_SERVICE",
+    "Fue_Lead"
+  ],
+  "new_only_columns": [
+    "Lead_compra_1"
+  ],
+  "historical_target_distribution": {
+    "N": 0.9122637771537838,
+    "Y": 0.08773622284621613
+  },
+  "highest_missing_columns_historical": [
+    {
+      "column": "QUEJA",
+      "missing_pct": 0.5740495098968114
+    },
+    {
+      "column": "DAYS_LAST_SERVICE",
+      "missing_pct": 0.4663301693396958
+    },
+    {
+      "column": "STATUS_SOCIAL",
+      "missing_pct": 0.22077899705421283
+    },
+    {
+      "column": "GENERO",
+      "missing_pct": 0.014625574945304828
+    },
+    {
+      "column": "CODE",
+      "missing_pct": 0.0
+    },
+    {
+      "column": "Customer_ID",
+      "missing_pct": 0.0
+    },
+    {
+      "column": "km_ultima_revision",
+      "missing_pct": 0.0
+    },
+    {
+      "column": "Km_medio_por_revision",
+      "missing_pct": 0.0
+    },
+    {
+      "column": "Margen_eur",
+      "missing_pct": 0.0
+    },
+    {
+      "column": "RENTA_MEDIA_ESTIMADA",
+      "missing_pct": 0.0
+    }
+  ],
+  "highest_missing_columns_new_clients": [
+    {
+      "column": "QUEJA",
+      "missing_pct": 1.0
+    },
+    {
+      "column": "STATUS_SOCIAL",
+      "missing_pct": 0.2173
+    },
+    {
+      "column": "GENERO",
+      "missing_pct": 0.015
+    },
+    {
+      "column": "CODE",
+      "missing_pct": 0.0
+    },
+    {
+      "column": "Customer_ID",
+      "missing_pct": 0.0
+    },
+    {
+      "column": "RENTA_MEDIA_ESTIMADA",
+      "missing_pct": 0.0
+    },
+    {
+      "column": "Margen_eur",
+      "missing_pct": 0.0
+    },
+    {
+      "column": "CODIGO_POSTAL",
+      "missing_pct": 0.0
+    },
+    {
+      "column": "COSTE_VENTA_NO_IMPUESTOS",
+      "missing_pct": 0.0
+    },
+    {
+      "column": "Margen_eur_bruto",
+      "missing_pct": 0.0
+    }
+  ],
+  "highest_zero_or_missing_columns": [
+    {
+      "column": "MANTENIMIENTO_GRATUITO",
+      "historical_missing_pct": 0.0,
+      "historical_zero_pct": 0.8798601181760237,
+      "new_clients_missing_pct": 0.0,
+      "new_clients_zero_pct": 0.8845
+    },
+    {
+      "column": "Km_medio_por_revision",
+      "historical_missing_pct": 0.0,
+      "historical_zero_pct": 0.4663301693396958,
+      "new_clients_missing_pct": 0.0,
+      "new_clients_zero_pct": 1.0
+    },
+    {
+      "column": "Revisiones",
+      "historical_missing_pct": 0.0,
+      "historical_zero_pct": 0.4663301693396958,
+      "new_clients_missing_pct": 0.0,
+      "new_clients_zero_pct": 1.0
+    },
+    {
+      "column": "km_ultima_revision",
+      "historical_missing_pct": 0.0,
+      "historical_zero_pct": 0.4663301693396958,
+      "new_clients_missing_pct": 0.0,
+      "new_clients_zero_pct": 1.0
+    },
+    {
+      "column": "ENCUESTA_CLIENTE_ZONA_TALLER",
+      "historical_missing_pct": 0.0,
+      "historical_zero_pct": 0.23747179107305896,
+      "new_clients_missing_pct": 0.0,
+      "new_clients_zero_pct": 0.2351
+    },
+    {
+      "column": "RENTA_MEDIA_ESTIMADA",
+      "historical_missing_pct": 0.0,
+      "historical_zero_pct": 0.2252407448879395,
+      "new_clients_missing_pct": 0.0,
+      "new_clients_zero_pct": 0.2225
+    },
+    {
+      "column": "COSTE_VENTA_NO_IMPUESTOS",
+      "historical_missing_pct": 0.0,
+      "historical_zero_pct": 0.07936398559837379,
+      "new_clients_missing_pct": 0.0,
+      "new_clients_zero_pct": 0.0796
+    },
+    {
+      "column": "Edad",
+      "historical_missing_pct": 0.0,
+      "historical_zero_pct": 0.0,
+      "new_clients_missing_pct": 0.0,
+      "new_clients_zero_pct": 0.0
+    },
+    {
+      "column": "Kw",
+      "historical_missing_pct": 0.0,
+      "historical_zero_pct": 0.0,
+      "new_clients_missing_pct": 0.0,
+      "new_clients_zero_pct": 0.0
+    },
+    {
+      "column": "Margen_eur",
+      "historical_missing_pct": 0.0,
+      "historical_zero_pct": 0.0,
+      "new_clients_missing_pct": 0.0,
+      "new_clients_zero_pct": 0.0
+    }
+  ],
+  "highest_outlier_share_columns": [
+    {
+      "column": "RENTA_MEDIA_ESTIMADA",
+      "outlier_share": 0.2252407448879395
+    },
+    {
+      "column": "DAYS_LAST_SERVICE",
+      "outlier_share": 0.08308854385228703
+    },
+    {
+      "column": "km_ultima_revision",
+      "outlier_share": 0.051439301279953144
+    },
+    {
+      "column": "Margen_eur",
+      "outlier_share": 0.012110458405829558
+    },
+    {
+      "column": "Kw",
+      "outlier_share": 0.006649554686557908
+    },
+    {
+      "column": "Edad",
+      "outlier_share": 0.004151664972695482
+    },
+    {
+      "column": "Revisiones",
+      "outlier_share": 0.0027046116212165582
+    },
+    {
+      "column": "PVP",
+      "outlier_share": 0.0
+    },
+    {
+      "column": "Km_medio_por_revision",
+      "outlier_share": 0.0
+    },
+    {
+      "column": "Margen_eur_bruto",
+      "outlier_share": 0.0
+    }
+  ],
+  "output_files": {
+    "historical_column_profile": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/tables/historical_column_profile.csv",
+    "new_clients_column_profile": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/tables/new_clients_column_profile.csv",
+    "schema_comparison": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/tables/schema_comparison.csv",
+    "historical_numeric_summary": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/tables/historical_numeric_summary.csv",
+    "new_clients_numeric_summary": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/tables/new_clients_numeric_summary.csv",
+    "historical_top_categories": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/tables/historical_top_categories.csv",
+    "new_clients_top_categories": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/tables/new_clients_top_categories.csv",
+    "historical_missingness_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/historical_missingness_top20.png",
+    "new_clients_missingness_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/new_clients_missingness_top20.png",
+    "missing_zero_overview_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/missing_zero_overview.png",
+    "numeric_distributions_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/numeric_distributions_grid.png",
+    "categorical_distributions_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/categorical_distributions_grid.png",
+    "numeric_bivariate_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/numeric_bivariate_churn.png",
+    "categorical_bivariate_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/categorical_bivariate_churn.png",
+    "correlation_heatmap_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/correlation_heatmap_churn.png",
+    "outlier_overview_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/outlier_overview.png",
+    "temporal_patterns_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/temporal_churn_patterns.png",
+    "pvp_distribution_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/pvp_distribution_raw.png",
+    "historical_target_distribution_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/historical_target_distribution.png",
+    "top_models_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/top_models_raw.png",
+    "model_churn_overview_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/00_eda/model_churn_overview.png"
+  },
+  "key_findings": [
+    "El EDA ahora cubre estructura, distribuciones, relación con churn, correlaciones, outliers y patrones temporales en una sola ejecución.",
+    "Las vistas de missing y ceros separan problemas de dato ausente frente a señales plausibles pero degeneradas por ceros estructurales.",
+    "Las bivariantes y la vista temporal permiten validar si el churn cambia con antigüedad, año de venta o por categorías comerciales antes del modelado."
+  ]
+}

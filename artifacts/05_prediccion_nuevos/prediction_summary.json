@@ -1,0 +1,305 @@
+{
+  "best_model_name": "xgboost_ohe_balanced_tuned_conservative",
+  "best_model_family": "sklearn",
+  "new_clients_scored": 9977,
+  "source_new_client_rows": 10000,
+  "duplicate_customer_rows_removed": 23,
+  "deduplication_rule": "Se conserva el registro más actual por fecha_venta para cada customer_id.",
+  "mean_predicted_churn_probability": 0.13984638715134243,
+  "median_predicted_churn_probability": 0.1231301613443959,
+  "expected_churners_sum_probability": 1395.2474046089435,
+  "recommended_threshold": 0.205,
+  "recommended_threshold_strategy_type": "precision_guardrail_global_threshold",
+  "recommended_threshold_group_col": null,
+  "recommended_threshold_by_group": {},
+  "reference_f1_threshold": 0.19,
+  "clients_above_recommended_threshold": 3185,
+  "clients_above_reference_f1_threshold": 3439,
+  "mean_estimated_cltv_eur": 362.2535956118089,
+  "median_estimated_cltv_eur": 295.457382864,
+  "maintenance_forecast_model": {
+    "training_rows": 6769,
+    "exact_accuracy": 0.42035398230088494,
+    "mae_revisions_rounded": 0.9941002949852508,
+    "within_one_revision_rate_rounded": 0.7123893805309734,
+    "mae_revisions": 0.9941002949852508,
+    "within_one_revision_rate": 0.7123893805309734,
+    "mae_structural_revisions": NaN,
+    "mae_expected_revisions": 1.0161135885356039,
+    "within_one_revision_rate_expected": 0.5973451327433629,
+    "group_profile_alignment_mae": 0.2811085827591351,
+    "churn_bucket_alignment_mae": 0.3362526416505167,
+    "prediction_method": "two_stage_revision_forecast_with_churn_caps",
+    "prediction_shrinkage": 0.0,
+    "target_mean_n": 2.1172994533904563,
+    "structural_mean_prediction": NaN,
+    "adjusted_mean_prediction": 1.8675363574321573,
+    "mean_any_revision_probability": 0.6347169345958288,
+    "predicted_mean_n": 1.89887394751698,
+    "predicted_median_n": 1.687778067977138,
+    "predicted_std_n": 1.2690486804847578,
+    "predicted_share_zero": 0.2555,
+    "predicted_share_three_plus": 0.2418,
+    "predicted_share_five_plus": 0.0647,
+    "retention_any_revision_model": {
+      "target_definition": "cliente con al menos una revision en los 5 anos posteriores a la venta",
+      "validation_rows": 1356.0,
+      "positive_rate": 0.7396755162241888,
+      "roc_auc": 0.9208775938473531,
+      "average_precision": 0.9661279435869814,
+      "brier_score": 0.10090485948150602,
+      "optimal_threshold": 0.23616892043943585,
+      "precision_at_optimal_threshold": 0.8735632183908046,
+      "recall_at_optimal_threshold": 0.9850448654037887,
+      "f1_at_optimal_threshold": 0.9259606373008434,
+      "accuracy_at_optimal_threshold": 0.883480825958702
+    }
+  },
+  "segment_distribution": [
+    {
+      "segmento_riesgo": "CRITICO",
+      "clientes": 965,
+      "probabilidad_media": 0.34318891832805215,
+      "pvp_medio": 18777.035233160623,
+      "margen_neto_medio": 810.4454818652849,
+      "share_clientes": 0.09672246166182219
+    },
+    {
+      "segmento_riesgo": "ALTO",
+      "clientes": 2025,
+      "probabilidad_media": 0.2654257924481059,
+      "pvp_medio": 19748.12888888889,
+      "margen_neto_medio": 361.12274074074077,
+      "share_clientes": 0.20296682369449734
+    },
+    {
+      "segmento_riesgo": "MEDIO_ALTO",
+      "clientes": 195,
+      "probabilidad_media": 0.20993281730800703,
+      "pvp_medio": 23374.764102564102,
+      "margen_neto_medio": 33.288512820512835,
+      "share_clientes": 0.019544953392803446
+    },
+    {
+      "segmento_riesgo": "BAJO",
+      "clientes": 6792,
+      "probabilidad_media": 0.07150264566252906,
+      "pvp_medio": 25378.158568904593,
+      "margen_neto_medio": 2263.377429328622,
+      "share_clientes": 0.6807657612508771
+    }
+  ],
+  "top_10_priority_clients": [
+    {
+      "registro_id": "SYN003151",
+      "customer_id": 106140,
+      "churn_probability": 0.4897789566627858,
+      "segmento_riesgo": "CRITICO",
+      "tienda_desc": "SEVILLA",
+      "modelo": "A",
+      "any_revision_probability": 0.6771691557521468,
+      "revisiones_futuras_esperadas": 0.45,
+      "revisiones_futuras_probables": 0
+    },
+    {
+      "registro_id": "SYN000020",
+      "customer_id": 100155,
+      "churn_probability": 0.46693818283384586,
+      "segmento_riesgo": "CRITICO",
+      "tienda_desc": "SEVILLA",
+      "modelo": "B",
+      "any_revision_probability": 0.747261963870591,
+      "revisiones_futuras_esperadas": 0.45,
+      "revisiones_futuras_probables": 0
+    },
+    {
+      "registro_id": "SYN002017",
+      "customer_id": 92856,
+      "churn_probability": 0.45193326134723594,
+      "segmento_riesgo": "CRITICO",
+      "tienda_desc": "MADRID NORTE",
+      "modelo": "A",
+      "any_revision_probability": 0.615102148030365,
+      "revisiones_futuras_esperadas": 0.45,
+      "revisiones_futuras_probables": 0
+    },
+    {
+      "registro_id": "SYN007553",
+      "customer_id": 8686,
+      "churn_probability": 0.4427316607004047,
+      "segmento_riesgo": "CRITICO",
+      "tienda_desc": "MADRID OESTE",
+      "modelo": "A",
+      "any_revision_probability": 0.7031523663654081,
+      "revisiones_futuras_esperadas": 0.77,
+      "revisiones_futuras_probables": 0
+    },
+    {
+      "registro_id": "SYN005677",
+      "customer_id": 105212,
+      "churn_probability": 0.44236163418807695,
+      "segmento_riesgo": "CRITICO",
+      "tienda_desc": "BARCELONA SUR",
+      "modelo": "B",
+      "any_revision_probability": 0.9585928026580488,
+      "revisiones_futuras_esperadas": 0.9,
+      "revisiones_futuras_probables": 1
+    },
+    {
+      "registro_id": "SYN002562",
+      "customer_id": 105668,
+      "churn_probability": 0.44197875587517516,
+      "segmento_riesgo": "CRITICO",
+      "tienda_desc": "MADRID SUR",
+      "modelo": "A",
+      "any_revision_probability": 0.6161279678039709,
+      "revisiones_futuras_esperadas": 0.66,
+      "revisiones_futuras_probables": 0
+    },
+    {
+      "registro_id": "SYN000495",
+      "customer_id": 107995,
+      "churn_probability": 0.43753262370011725,
+      "segmento_riesgo": "CRITICO",
+      "tienda_desc": "MADRID OESTE",
+      "modelo": "B",
+      "any_revision_probability": 0.9379094888100351,
+      "revisiones_futuras_esperadas": 0.9,
+      "revisiones_futuras_probables": 1
+    },
+    {
+      "registro_id": "SYN005273",
+      "customer_id": 107556,
+      "churn_probability": 0.43578418269356034,
+      "segmento_riesgo": "CRITICO",
+      "tienda_desc": "BARCELONA CENTRO",
+      "modelo": "B",
+      "any_revision_probability": 0.748081712151784,
+      "revisiones_futuras_esperadas": 0.69,
+      "revisiones_futuras_probables": 0
+    },
+    {
+      "registro_id": "SYN007355",
+      "customer_id": 105125,
+      "churn_probability": 0.43496779444185696,
+      "segmento_riesgo": "CRITICO",
+      "tienda_desc": "MADRID ESTE",
+      "modelo": "B",
+      "any_revision_probability": 0.7545498015295556,
+      "revisiones_futuras_esperadas": 0.89,
+      "revisiones_futuras_probables": 0
+    },
+    {
+      "registro_id": "SYN007664",
+      "customer_id": 100710,
+      "churn_probability": 0.433106064266693,
+      "segmento_riesgo": "CRITICO",
+      "tienda_desc": "BARCELONA SUR",
+      "modelo": "D",
+      "any_revision_probability": 0.9026686356467786,
+      "revisiones_futuras_esperadas": 0.8,
+      "revisiones_futuras_probables": 1
+    }
+  ],
+  "highest_risk_tiendas": [
+    {
+      "tienda_desc": "BILBAO",
+      "clientes": 504,
+      "probabilidad_media": 0.1455366626710939,
+      "clientes_alto_riesgo": 171,
+      "clientes_criticos": 48,
+      "share_alto_riesgo": 0.3392857142857143
+    },
+    {
+      "tienda_desc": "BARCELONA SUR",
+      "clientes": 805,
+      "probabilidad_media": 0.14451744177461545,
+      "clientes_alto_riesgo": 268,
+      "clientes_criticos": 105,
+      "share_alto_riesgo": 0.33291925465838507
+    },
+    {
+      "tienda_desc": "MADRID NORTE",
+      "clientes": 1225,
+      "probabilidad_media": 0.14449186512594853,
+      "clientes_alto_riesgo": 404,
+      "clientes_criticos": 123,
+      "share_alto_riesgo": 0.32979591836734695
+    },
+    {
+      "tienda_desc": "BARCELONA NORTE",
+      "clientes": 842,
+      "probabilidad_media": 0.14315450893623963,
+      "clientes_alto_riesgo": 263,
+      "clientes_criticos": 90,
+      "share_alto_riesgo": 0.31235154394299286
+    },
+    {
+      "tienda_desc": "MADRID ESTE",
+      "clientes": 1328,
+      "probabilidad_media": 0.14134368643335482,
+      "clientes_alto_riesgo": 450,
+      "clientes_criticos": 132,
+      "share_alto_riesgo": 0.338855421686747
+    }
+  ],
+  "highest_risk_modelos": [
+    {
+      "modelo": "C",
+      "clientes": 703,
+      "probabilidad_media": 0.22625227673812517,
+      "clientes_alto_riesgo": 467,
+      "margen_neto_medio": -1508.1496870554765,
+      "share_alto_riesgo": 0.6642958748221907
+    },
+    {
+      "modelo": "A",
+      "clientes": 1272,
+      "probabilidad_media": 0.20152508912446973,
+      "clientes_alto_riesgo": 767,
+      "margen_neto_medio": 779.5538364779874,
+      "share_alto_riesgo": 0.6029874213836478
+    },
+    {
+      "modelo": "B",
+      "clientes": 2773,
+      "probabilidad_media": 0.17817828272797664,
+      "clientes_alto_riesgo": 1179,
+      "margen_neto_medio": 1998.9588604399567,
+      "share_alto_riesgo": 0.425171294626758
+    },
+    {
+      "modelo": "D",
+      "clientes": 1544,
+      "probabilidad_media": 0.1629606917668709,
+      "clientes_alto_riesgo": 653,
+      "margen_neto_medio": -1033.4694689119171,
+      "share_alto_riesgo": 0.4229274611398964
+    },
+    {
+      "modelo": "E",
+      "clientes": 118,
+      "probabilidad_media": 0.11748328473456292,
+      "clientes_alto_riesgo": 20,
+      "margen_neto_medio": -158.3836440677966,
+      "share_alto_riesgo": 0.1694915254237288
+    }
+  ],
+  "output_files": {
+    "probability_distribution_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/05_prediccion_nuevos/probability_distribution_new_clients.png",
+    "segment_distribution_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/05_prediccion_nuevos/segment_distribution_new_clients.png",
+    "top_tiendas_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/05_prediccion_nuevos/top_tiendas_riesgo.png",
+    "cltv_vs_risk_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/05_prediccion_nuevos/cltv_vs_risk_segment.png",
+    "risk_profile_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/05_prediccion_nuevos/risk_profile_new_clients.png",
+    "status_social_risk_distribution_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/05_prediccion_nuevos/status_social_risk_distribution.png",
+    "en_garantia_risk_distribution_plot": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/05_prediccion_nuevos/en_garantia_risk_distribution.png"
+  },
+  "key_conclusions": [
+    "Las probabilidades se generan con el mismo pipeline validado en entrenamiento y evaluacion, incluyendo la calibracion probabilistica final.",
+    "La politica recomendada usa como base el threshold 0.20 para reducir falsos positivos y puede ajustarlo por segmento cuando evaluacion demuestra mejora material.",
+    "La segmentacion usa ese threshold recomendado y los deciles del entrenamiento para graduar la intensidad de la accion.",
+    "El forecast de revisiones futuras ahora usa un RandomForest regressor sobre cohortes maduras y añade la probabilidad de churn como senal de perfil para evitar salidas planas.",
+    "Antes del plan de negocio se estima N, el numero esperado de mantenimientos futuros, para recalcular C(n) y el CLTV en nuevos clientes.",
+    "Las nuevas vistas cruzan riesgo con CLTV y con el perfil medio de cliente para priorizar retencion con criterio comercial, no solo probabilistico."
+  ]
+}

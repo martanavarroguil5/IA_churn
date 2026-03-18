@@ -1,0 +1,155 @@
+{
+  "benchmark_name": "survival_aft_xgboost_calibrated",
+  "train_rows": 20363,
+  "holdout_rows": 5014,
+  "oof_binary_metrics": {
+    "roc_auc": 0.6325267274940639,
+    "average_precision": 0.2582482226923643,
+    "log_loss": 0.4735167584932771,
+    "brier_score": 0.15307535488548887,
+    "mean_probability": 0.2001178608260079,
+    "observed_churn_rate": 0.20011786082600796
+  },
+  "holdout_binary_metrics": {
+    "roc_auc": 0.6118091323150262,
+    "average_precision": 0.24888237953694436,
+    "log_loss": 0.48158906876837426,
+    "brier_score": 0.15577825235260165,
+    "mean_probability": 0.19931089646925634,
+    "observed_churn_rate": 0.20303151176705225
+  },
+  "recommended_threshold": 0.255,
+  "holdout_threshold_metrics": {
+    "threshold": 0.255,
+    "share_targeted": 0.43657758276824893,
+    "precision": 0.2553677478300594,
+    "recall": 0.5491159135559921,
+    "specificity": 0.5920920920920921,
+    "f1": 0.34861241035235424,
+    "tp": 559,
+    "fp": 1630,
+    "fn": 459,
+    "tn": 2366,
+    "campaign_active_clients": 2175,
+    "campaign_active_share": 0.43378540087754286,
+    "expected_incremental_margin_total_eur": 6113.6076994533705,
+    "expected_incremental_revenue_total_eur": 36546.25135998224,
+    "marketing_spend_total_eur": 8067.058617640477,
+    "expected_roi": 0.7578484289285519,
+    "average_campaign_margin_pct": 0.38410670683834736,
+    "profitable_target_share": 1.0
+  },
+  "new_clients_scored": 10000,
+  "new_clients_above_threshold": 4414,
+  "new_clients_mean_probability": 0.19892029780689596,
+  "strategy_summary": {
+    "campaign_active_clients": 3953,
+    "expected_incremental_margin_total_eur": 9731.951769269737,
+    "expected_incremental_revenue_total_eur": 57382.506328168995,
+    "capacity_scenarios": [
+      {
+        "capacity": 500,
+        "selected_clients": 500,
+        "expected_incremental_margin_total_eur": 3151.6808936804446,
+        "expected_incremental_revenue_total_eur": 13183.906706386202,
+        "avg_expected_margin_per_client_eur": 6.303361787360889
+      },
+      {
+        "capacity": 1000,
+        "selected_clients": 1000,
+        "expected_incremental_margin_total_eur": 4536.746371572177,
+        "expected_incremental_revenue_total_eur": 21838.03183575157,
+        "avg_expected_margin_per_client_eur": 4.5367463715721765
+      },
+      {
+        "capacity": 1500,
+        "selected_clients": 1500,
+        "expected_incremental_margin_total_eur": 5609.803023878644,
+        "expected_incremental_revenue_total_eur": 28664.600506089544,
+        "avg_expected_margin_per_client_eur": 3.7398686825857625
+      },
+      {
+        "capacity": 2000,
+        "selected_clients": 2000,
+        "expected_incremental_margin_total_eur": 6575.316924271666,
+        "expected_incremental_revenue_total_eur": 35009.18795416971,
+        "avg_expected_margin_per_client_eur": 3.287658462135833
+      },
+      {
+        "capacity": 3000,
+        "selected_clients": 3000,
+        "expected_incremental_margin_total_eur": 8310.547952045075,
+        "expected_incremental_revenue_total_eur": 46858.63371921441,
+        "avg_expected_margin_per_client_eur": 2.770182650681692
+      }
+    ]
+  },
+  "comparison_vs_current_main_model": {
+    "current_main_holdout_metrics": {
+      "roc_auc": 0.7648045566699395,
+      "average_precision": 0.2916019146257821,
+      "mean_probability": 0.136156912868151,
+      "observed_churn_rate": 0.1404719194149303
+    },
+    "current_main_business_metrics": {
+      "threshold": 0.135,
+      "share_targeted": 0.45342900510556094,
+      "precision": 0.2480219111381619,
+      "recall": 0.8005893909626719,
+      "specificity": 0.6033071118959704,
+      "f1": 0.37871747211895906,
+      "tp": 815,
+      "fp": 2471,
+      "fn": 203,
+      "tn": 3758,
+      "campaign_active_clients": 2931,
+      "campaign_active_share": 0.40444321788326204,
+      "expected_incremental_margin_total_eur": 11216.741687773592,
+      "expected_incremental_revenue_total_eur": 56871.98266531096,
+      "marketing_spend_total_eur": 10155.590038598197,
+      "expected_roi": 1.1044894137260655,
+      "average_campaign_margin_pct": 0.37294736999816086,
+      "profitable_target_share": 1.0
+    },
+    "survival_holdout_metrics": {
+      "roc_auc": 0.6118091323150262,
+      "average_precision": 0.24888237953694436,
+      "log_loss": 0.48158906876837426,
+      "brier_score": 0.15577825235260165,
+      "mean_probability": 0.19931089646925634,
+      "observed_churn_rate": 0.20303151176705225
+    },
+    "survival_holdout_business_metrics": {
+      "threshold": 0.255,
+      "share_targeted": 0.43657758276824893,
+      "precision": 0.2553677478300594,
+      "recall": 0.5491159135559921,
+      "specificity": 0.5920920920920921,
+      "f1": 0.34861241035235424,
+      "tp": 559,
+      "fp": 1630,
+      "fn": 459,
+      "tn": 2366,
+      "campaign_active_clients": 2175,
+      "campaign_active_share": 0.43378540087754286,
+      "expected_incremental_margin_total_eur": 6113.6076994533705,
+      "expected_incremental_revenue_total_eur": 36546.25135998224,
+      "marketing_spend_total_eur": 8067.058617640477,
+      "expected_roi": 0.7578484289285519,
+      "average_campaign_margin_pct": 0.38410670683834736,
+      "profitable_target_share": 1.0
+    }
+  },
+  "artifacts": {
+    "booster_path": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/03_entrenamiento/survival_aft_booster.json",
+    "preprocessor_path": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/03_entrenamiento/survival_aft_preprocessor.joblib",
+    "calibrator_path": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/03_entrenamiento/survival_aft_calibrator.joblib",
+    "holdout_predictions_path": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/03_entrenamiento/tables/survival_aft_holdout_predictions.csv",
+    "new_client_predictions_path": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/03_entrenamiento/tables/survival_aft_new_client_predictions.csv"
+  },
+  "notes": [
+    "El benchmark survival se entrena solo sobre filas maduras con days_last_service observado; no sustituye automaticamente al pipeline principal.",
+    "El score de supervivencia se calibra a probabilidad binaria de churn_400 mediante isotonic regression sobre OOF.",
+    "La adopcion debe decidirse por comparacion contra negocio final, no solo por metricas predictivas."
+  ]
+}

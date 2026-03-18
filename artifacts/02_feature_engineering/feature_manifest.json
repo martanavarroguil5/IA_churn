@@ -1,0 +1,347 @@
+{
+  "source_files": {
+    "historical": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/01_preprocessing/tables/historico_preprocesado.csv",
+    "new_clients": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/01_preprocessing/tables/nuevos_clientes_preprocesado.csv"
+  },
+  "output_files": {
+    "historical_features": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/02_feature_engineering/tables/historico_features.csv",
+    "new_clients_features": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/02_feature_engineering/tables/nuevos_clientes_features.csv",
+    "governance": "/Users/jorgesrab/Desktop/Marta/IA/IA_churn 3/artifacts/02_feature_engineering/tables/feature_governance.csv"
+  },
+  "row_counts": {
+    "historical": 58049,
+    "new_clients": 10000
+  },
+  "selected_feature_count": 74,
+  "categorical_feature_count": 26,
+  "numeric_feature_count": 48,
+  "selected_features": [
+    "pvp",
+    "coste_venta_no_impuestos",
+    "edad",
+    "renta_media_estimada",
+    "encuesta_cliente_zona_taller",
+    "kw",
+    "mantenimientos_gratuitos",
+    "lead_compra",
+    "motivo_venta",
+    "forma_pago",
+    "extension_garantia",
+    "seguro_bateria_largo_plazo",
+    "genero",
+    "codigo_postal_prefijo",
+    "status_social",
+    "modelo",
+    "tipo_carroceria",
+    "fuel",
+    "equipamiento",
+    "tienda_desc",
+    "origen",
+    "margen_eur_bruto",
+    "margen_eur",
+    "coste_venta_no_impuestos_missing_flag",
+    "renta_media_estimada_missing_flag",
+    "encuesta_cliente_zona_taller_missing_flag",
+    "genero_missing_flag",
+    "status_social_missing_flag",
+    "seguro_bateria_flag",
+    "margen_pct_catalogo",
+    "gastos_marketing_pct_catalogo",
+    "mantenimiento_medio_coste",
+    "comision_marca_pct",
+    "motivo_no_particular_flag",
+    "venta_financiada_flag",
+    "financiacion_marca_flag",
+    "prestamo_bancario_flag",
+    "origen_online_flag",
+    "extension_financiada_flag",
+    "extension_regalo_flag",
+    "bundle_postventa_score",
+    "equipamiento_nivel",
+    "engagement_score",
+    "mantenimiento_sobre_pvp_pct",
+    "marketing_sobre_margen_pct",
+    "comision_sobre_margen_pct",
+    "precio_por_kw",
+    "descuento_por_kw",
+    "margen_por_kw",
+    "bundle_por_precio_pct",
+    "residuo_renta_vehiculo",
+    "valor_financiado_estimado",
+    "presion_costes_pct",
+    "modelo_grupo",
+    "status_social_grupo",
+    "extension_garantia_grupo",
+    "modelo_equipamiento_combo",
+    "modelo_origen_combo",
+    "pago_motivo_combo",
+    "pago_origen_combo",
+    "valor_cliente_segmento",
+    "perfil_postventa_segmento",
+    "pvp_segmento",
+    "edad_segmento",
+    "renta_segmento",
+    "margen_neto_segmento",
+    "margen_neto_pct",
+    "descuento_implicito_eur",
+    "descuento_implicito_pct",
+    "coste_venta_pct",
+    "ratio_pvp_renta",
+    "kw_por_1000eur",
+    "margen_neto_sobre_bruto",
+    "indice_valor_producto"
+  ],
+  "categorical_features": [
+    "motivo_venta",
+    "forma_pago",
+    "extension_garantia",
+    "seguro_bateria_largo_plazo",
+    "genero",
+    "codigo_postal_prefijo",
+    "status_social",
+    "modelo",
+    "tipo_carroceria",
+    "fuel",
+    "equipamiento",
+    "tienda_desc",
+    "origen",
+    "modelo_grupo",
+    "status_social_grupo",
+    "extension_garantia_grupo",
+    "modelo_equipamiento_combo",
+    "modelo_origen_combo",
+    "pago_motivo_combo",
+    "pago_origen_combo",
+    "valor_cliente_segmento",
+    "perfil_postventa_segmento",
+    "pvp_segmento",
+    "edad_segmento",
+    "renta_segmento",
+    "margen_neto_segmento"
+  ],
+  "numeric_features": [
+    "pvp",
+    "coste_venta_no_impuestos",
+    "edad",
+    "renta_media_estimada",
+    "encuesta_cliente_zona_taller",
+    "kw",
+    "mantenimientos_gratuitos",
+    "lead_compra",
+    "margen_eur_bruto",
+    "margen_eur",
+    "coste_venta_no_impuestos_missing_flag",
+    "renta_media_estimada_missing_flag",
+    "encuesta_cliente_zona_taller_missing_flag",
+    "genero_missing_flag",
+    "status_social_missing_flag",
+    "seguro_bateria_flag",
+    "margen_pct_catalogo",
+    "gastos_marketing_pct_catalogo",
+    "mantenimiento_medio_coste",
+    "comision_marca_pct",
+    "motivo_no_particular_flag",
+    "venta_financiada_flag",
+    "financiacion_marca_flag",
+    "prestamo_bancario_flag",
+    "origen_online_flag",
+    "extension_financiada_flag",
+    "extension_regalo_flag",
+    "bundle_postventa_score",
+    "equipamiento_nivel",
+    "engagement_score",
+    "mantenimiento_sobre_pvp_pct",
+    "marketing_sobre_margen_pct",
+    "comision_sobre_margen_pct",
+    "precio_por_kw",
+    "descuento_por_kw",
+    "margen_por_kw",
+    "bundle_por_precio_pct",
+    "residuo_renta_vehiculo",
+    "valor_financiado_estimado",
+    "presion_costes_pct",
+    "margen_neto_pct",
+    "descuento_implicito_eur",
+    "descuento_implicito_pct",
+    "coste_venta_pct",
+    "ratio_pvp_renta",
+    "kw_por_1000eur",
+    "margen_neto_sobre_bruto",
+    "indice_valor_producto"
+  ],
+  "excluded_columns": [
+    "anio_venta",
+    "antiguedad_vehiculo_anios",
+    "antiguedad_vehiculo_dias",
+    "codigo_postal",
+    "coste_transporte",
+    "costes_modelo_missing_flag",
+    "dataset",
+    "days_last_service",
+    "days_last_service_missing_flag",
+    "dias_hasta_fin_garantia",
+    "en_garantia",
+    "extension_garantia_flag",
+    "fecha_base",
+    "fecha_fin_garantia",
+    "fecha_venta",
+    "followup_days",
+    "garantia_vencida_flag",
+    "id_producto",
+    "km_medio_por_revision",
+    "km_medio_por_revision_missing_flag",
+    "km_ultima_revision",
+    "km_ultima_revision_missing_flag",
+    "margen_distribuidor_pct",
+    "mes_venta",
+    "origen_internet_flag",
+    "prov_desc",
+    "queja",
+    "queja_flag",
+    "queja_informada_flag",
+    "revisiones",
+    "sin_revisiones_flag",
+    "target_mature_400_flag",
+    "transmision",
+    "trimestre_venta",
+    "zona"
+  ],
+  "critical_assumptions": [
+    "El modelo final debe entrenarse solo con features disponibles en scoring sobre nuevos clientes.",
+    "Se excluyen variables de taller y temporalidad relativa porque el scoring real ocurre sin historial postventa y con fecha_base desalineada.",
+    "La validacion del modelo posterior debe hacerse por grupos de customer_id para evitar fuga entre cliente repetido y split aleatorio."
+  ],
+  "reference_artifacts": {
+    "rare_category_maps": {
+      "modelo": {
+        "keep_values": [
+          "B",
+          "I",
+          "D",
+          "A",
+          "C",
+          "H",
+          "J"
+        ],
+        "other_label": "OTROS_MODELOS"
+      },
+      "status_social": {
+        "keep_values": [
+          "DESCONOCIDO",
+          "C",
+          "D",
+          "E",
+          "B",
+          "H",
+          "A",
+          "G",
+          "I",
+          "K"
+        ],
+        "other_label": "OTROS_STATUS"
+      },
+      "extension_garantia": {
+        "keep_values": [
+          "NO",
+          "SI, Financiera",
+          "SI"
+        ],
+        "other_label": "OTROS_EXTENSION"
+      }
+    },
+    "segments": {
+      "pvp_segmento": {
+        "bins": [
+          -Infinity,
+          19731.0,
+          23542.0,
+          27959.0,
+          Infinity
+        ],
+        "labels": [
+          "ENTRY",
+          "CORE",
+          "UPPER",
+          "PREMIUM"
+        ]
+      },
+      "edad_segmento": {
+        "bins": [
+          -Infinity,
+          30.0,
+          40.0,
+          50.0,
+          65.0,
+          Infinity
+        ],
+        "labels": [
+          "JOVEN",
+          "ADULTO_JOVEN",
+          "ADULTO",
+          "MADURO",
+          "SENIOR"
+        ]
+      },
+      "renta_segmento": {
+        "bins": [
+          -Infinity,
+          25094.0,
+          27836.0,
+          31670.0,
+          Infinity
+        ],
+        "labels": [
+          "RENTA_BAJA",
+          "RENTA_MEDIA",
+          "RENTA_MEDIA_ALTA",
+          "RENTA_ALTA"
+        ]
+      },
+      "margen_neto_segmento": {
+        "bins": [
+          -Infinity,
+          0.0,
+          0.08018983050847457,
+          0.19892175672375903,
+          Infinity
+        ],
+        "labels": [
+          "PERDIDA",
+          "MARGEN_BAJO",
+          "MARGEN_MEDIO",
+          "MARGEN_ALTO"
+        ]
+      }
+    },
+    "winsor_limits": {
+      "ratio_pvp_renta": [
+        0.3619658543201152,
+        1.5587054705285466
+      ],
+      "kw_por_1000eur": [
+        3.1317398883209737,
+        5.456197098088901
+      ],
+      "margen_neto_sobre_bruto": [
+        -5.708340441312814,
+        0.739614093866352
+      ],
+      "indice_valor_producto": [
+        9.713170731707317,
+        106.07292452830188
+      ],
+      "precio_por_kw": [
+        183.27783667002737,
+        319.311320754717
+      ],
+      "descuento_por_kw": [
+        20.977547169811324,
+        106.1406172839506
+      ],
+      "margen_por_kw": [
+        -59.72518048780488,
+        70.82513274336283
+      ]
+    }
+  }
+}
